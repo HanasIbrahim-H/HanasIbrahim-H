@@ -1,54 +1,60 @@
 
 <h1 align="center">HANAS IBRAHIM H</h1>
 
-<h3 align="center">BCA Student | Software Development</h3>
+<h3 align="center">BCA Student | Software Developer</h3>
 
 <p align="center">
-  Building my knowledge in programming and developing
-  practical solutions through technology.
+  Software development, programming and building practical
+  solutions through technology.
 </p>
 
 <p align="center">
   <a href="https://github.com/HanasIbrahim-H">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <img src="https://img.shields.io/badge/Python-Programming-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-Database-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL"/>
 </p>
 
 ---
 
 ## PROFESSIONAL SUMMARY
 
-I am currently pursuing a Bachelor of Computer Applications (BCA), with a focus on software development and practical programming.
+I am currently pursuing a Bachelor of Computer Applications (BCA), with a focus on software development and programming.
 
-I enjoy working on technical projects, exploring different technologies, and improving my problem-solving and development skills.
+I enjoy working on technical projects, exploring different technologies, and improving my problem-solving skills through practical experience.
 
-My goal is to build reliable software applications and continuously grow as a developer.
+My goal is to develop reliable software applications and continuously strengthen my technical knowledge.
 
 ---
 
 ## TECHNICAL SKILLS
 
-**Programming Languages**
-- Python
-- Java
-- C++
-- C
-- F#
-- C#
+### Programming Languages
 
-**Database**
-- SQL
-- SQL Lite
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,cs" alt="Programming Languages"/>
+  <img src="https://img.shields.io/badge/F%23-512BD4?style=flat-square&logo=fsharp&logoColor=white" alt="F Sharp"/>
+</p>
 
-**Data Visualization**
-- Tableau
+### Database
 
-**Development Tools**
-- Git
-- GitHub
-- Visual Studio Code
+<p>
+  <img src="https://skillicons.dev/icons?i=sqlite,mysql" alt="Database Technologies"/>
+  <img src="https://img.shields.io/badge/SQL-Database-4479A1?style=flat-square" alt="SQL"/>
+</p>
+
+### Data Visualization
+
+<p>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau"/>
+</p>
+
+### Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Development Tools"/>
+</p>
 
 ---
 
@@ -66,7 +72,7 @@ My goal is to build reliable software applications and continuously grow as a de
 
 I work on academic and collaborative projects to apply my technical knowledge to practical problems.
 
-More project details and source code will be available in my repositories.
+My repositories will showcase my projects, programming practice, and development work.
 
 ---
 
@@ -84,16 +90,16 @@ Nehru Arts and Science College, Coimbatore
 
 <p>
   <a href="https://github.com/HanasIbrahim-H">
-    <img src="https://img.shields.io/badge/GitHub-HanasIbrahim--H-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-HanasIbrahim--H-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
   </a>
 </p>
 
 <p>
-  <i>LinkedIn profile will be added soon.</i>
+  LinkedIn: Coming soon
 </p>
 
 ---
 
 <p align="center">
-  <b>Learning. Building. Improving.</b>
+  <b>Learning | Building | Improving</b>
 </p>
