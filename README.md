@@ -37,9 +37,6 @@ My goal is to build reliable software applications and continuously grow as a de
 - C
 - F#
 - C#
-- React JS
-- Typescript
-- Node JS
 
 **Database**
 - SQL
