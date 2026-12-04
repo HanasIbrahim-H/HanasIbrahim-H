@@ -32,9 +32,18 @@ My goal is to build reliable software applications and continuously grow as a de
 
 **Programming Languages**
 - Python
+- Java
+- C++
+- C
+- F#
+- C#
+- React JS
+- Typescript
+- Node JS
 
 **Database**
 - SQL
+- SQL Lite
 
 **Data Visualization**
 - Tableau
